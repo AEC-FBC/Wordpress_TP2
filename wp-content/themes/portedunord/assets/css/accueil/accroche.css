@@ -1,0 +1,33 @@
+/* Bandeau d’accroche */
+
+.accueil-accroche {
+    padding: 32px 24px;
+    background-color: #263236;
+    color: #fff;
+    text-align: center;
+}
+
+.accueil-accroche__titre {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: clamp(1.75rem, 4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+}
+
+.accueil-accroche__titre::after {
+    display: block;
+    width: 72px;
+    height: 4px;
+    margin: 24px auto 0;
+    border-radius: 4px;
+    background-color: #ffd33d;
+    content: "";
+}
+
+@media (max-width: 640px) {
+    .accueil-accroche {
+        padding: 48px 24px;
+    }
+}

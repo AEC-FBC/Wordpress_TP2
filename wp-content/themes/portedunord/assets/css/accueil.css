@@ -1,0 +1,65 @@
+/* Styles propres aux sections */
+
+@import url("./accueil/actions.css");
+@import url("./accueil/mission.css");
+@import url("./accueil/etapes.css");
+@import url("./accueil/accroche.css");
+@import url("./accueil/actualites.css");
+@import url("./accueil/partenaires.css");
+@import url("./accueil/invitation.css");
+
+/* Réglages globaux de l’accueil */
+
+.accueil {
+    --accueil-marge: clamp(40px, 4vw, 60px);
+    --accueil-gap: 32px;
+
+    color: #202c30;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Fonds pleine largeur, contenu avec les mêmes marges que le hero */
+
+.accueil-actions,
+.accueil-etapes,
+.accueil-actualites,
+.accueil-partenaires,
+.accueil-invitation {
+    padding-inline: var(--accueil-marge);
+}
+
+/* Suppression de l’ancienne limite de 1 200 px */
+
+.accueil-actions__grille,
+.accueil-etapes__conteneur,
+.accueil-actualites__conteneur,
+.accueil-partenaires__conteneur,
+.accueil-invitation__conteneur {
+    width: 100%;
+    max-width: none;
+    margin-inline: auto;
+}
+
+/* La mission ne possède pas de conteneur intérieur */
+
+.accueil-mission {
+    width: calc(100% - var(--accueil-marge) - var(--accueil-marge));
+    max-width: none;
+    margin-inline: auto;
+}
+
+/* Espacement des cartes */
+
+.accueil-actions__grille,
+.accueil-actualites__grille {
+    gap: var(--accueil-gap);
+}
+
+/* Mobile */
+
+@media (max-width: 900px) {
+    .accueil {
+        --accueil-marge: 24px;
+        --accueil-gap: 24px;
+    }
+}

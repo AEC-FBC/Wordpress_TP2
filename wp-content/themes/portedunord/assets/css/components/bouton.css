@@ -1,0 +1,72 @@
+/* Composant bouton */
+
+.bouton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 48px;
+    box-sizing: border-box;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color 180ms ease,
+        border-color 180ms ease;
+}
+
+.bouton__icone {
+    display: block;
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+}
+
+/* Variantes */
+
+.bouton--principal {
+    background-color: #00c2cc;
+    color: #152c30;
+}
+
+.bouton--principal:hover {
+    background-color: #00adb6;
+}
+
+.bouton--jaune {
+    background-color: #ffd33d;
+    color: #202c30;
+}
+
+.bouton--jaune:hover {
+    background-color: #f2c124;
+}
+
+.bouton--contour {
+    border-color: #526166;
+    background-color: transparent;
+    color: #202c30;
+}
+
+.bouton--contour:hover {
+    background-color: rgb(32 44 48 / 6%);
+}
+
+/* Navigation au clavier */
+
+.bouton:focus-visible {
+    outline: 3px solid #202c30;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bouton {
+        transition: none;
+    }
+}
