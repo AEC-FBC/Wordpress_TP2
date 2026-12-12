@@ -1,0 +1,35 @@
+# ========================================
+# WordPress
+# ========================================
+wp-content/*
+
+# Extensions
+!wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/.gitkeep
+!wp-content/plugins/super-infolettre/
+
+# Thèmes
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/.gitkeep
+
+# ========================================
+# Environnement local
+# ========================================
+.env
+.env.local
+*.log
+
+# ========================================
+# Système
+# ========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========================================
+# Éditeurs
+# ========================================
+.vscode/
+.idea/
