@@ -1,0 +1,15 @@
+/*
+Theme Name: Grands Frères Grandes Sœurs de la Porte du Nord
+*/
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+body>.site-footer {
+    margin-top: auto;
+}

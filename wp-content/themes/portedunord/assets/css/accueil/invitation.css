@@ -1,0 +1,105 @@
+/* Invitation finale */
+
+.accueil-invitation {
+    padding: 40px clamp(24px, 5vw, 40px);
+    background-color: #00c2cc;
+    color: #152c30;
+}
+
+.accueil-invitation__conteneur {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(32px, 5vw, 80px);
+}
+
+.accueil-invitation__contenu {
+    display: grid;
+    min-width: 0;
+    gap: 8px;
+}
+
+.accueil-invitation__titre {
+    max-width: 650px;
+    margin: 0;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+}
+
+.accueil-invitation__description {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Boutons */
+
+.accueil-invitation__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.accueil-invitation__bouton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    min-height: 48px;
+    box-sizing: border-box;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background-color: #ffd33d;
+    color: #202c30;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 180ms ease;
+}
+
+.accueil-invitation__bouton--secondaire {
+    border-color: #087a83;
+    background-color: transparent;
+}
+
+.accueil-invitation__bouton:hover {
+    background-color: #f2c124;
+}
+
+.accueil-invitation__bouton--secondaire:hover {
+    background-color: rgb(8 122 131 / 10%);
+}
+
+.accueil-invitation__bouton:focus-visible {
+    outline: 3px solid #202c30;
+    outline-offset: 4px;
+}
+
+/* Tablette et mobile */
+
+@media (max-width: 900px) {
+    .accueil-invitation__conteneur {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .accueil-invitation__actions {
+        flex-direction: column;
+    }
+
+    .accueil-invitation__bouton {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .accueil-invitation__bouton {
+        transition: none;
+    }
+}

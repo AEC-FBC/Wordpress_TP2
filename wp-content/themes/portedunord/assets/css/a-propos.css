@@ -1,0 +1,200 @@
+/* Page Qui sommes-nous */
+
+.a-propos {
+    --turquoise: #2dccd3;
+    --turquoise-fonce: #1f8f94;
+    --jaune: #ffb81c;
+    --jaune-fonce: #cf8e00;
+    --argent: #d9d9d6;
+    --gris-fonce: #54585a;
+    --blanc: #ffffff;
+    --noir: #000000;
+    --creme: #f9f8f1;
+    font-family: "Merriweather", serif;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--noir);
+}
+
+.a-propos h1,
+.a-propos h2,
+.a-propos h3 {
+    font-family: "Oswald", sans-serif;
+    text-transform: uppercase;
+}
+
+/* Bandeau */
+
+.a-propos__bandeau {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    overflow: hidden;
+}
+
+.a-propos__bandeau::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / 0.4);
+}
+
+.a-propos__bandeau-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.a-propos__titre {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-size: 3rem;
+    color: var(--blanc);
+}
+
+/* Valeurs */
+
+.a-propos__valeurs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding: 2.5rem 20%;
+    background: var(--creme);
+    text-align: center;
+}
+
+.carte-valeur__icone {
+    width: 90px;
+    height: auto;
+}
+
+.carte-valeur__titre {
+    margin: 0.5rem 0;
+    font-size: 1.25rem;
+    color: var(--turquoise);
+}
+
+.carte-valeur__texte p {
+    margin: 0;
+    font-size: 0.75rem;
+}
+
+/* Contenu */
+
+.a-propos__contenu {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.a-propos__contenu h2 {
+    margin: 2rem 0 1rem;
+    font-size: 1.5rem;
+    color: var(--turquoise);
+    text-align: center;
+}
+
+.a-propos__contenu p {
+    font-size: 0.75rem;
+}
+
+/* Témoignages */
+
+.a-propos__temoignages {
+    padding: 3rem 20%;
+    background: var(--gris-fonce);
+    text-align: center;
+}
+
+.a-propos__sous-titre {
+    margin: 0 0 2rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--blanc);
+    font-size: 1.75rem;
+    color: var(--blanc);
+}
+
+.a-propos__grille {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.carte-temoignage__lien {
+    position: relative;
+    display: block;
+    color: var(--blanc);
+    text-decoration: none;
+}
+
+.carte-temoignage__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border: 3px solid var(--jaune);
+    border-radius: 50%;
+}
+
+.carte-temoignage__action {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 0.4rem 0.8rem;
+    background: var(--jaune);
+    color: var(--noir);
+    font-size: 0.7rem;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.carte-temoignage__lien:hover .carte-temoignage__action {
+    opacity: 1;
+}
+
+/* « .a-propos » devant pour passer par-dessus la règle des titres plus haut */
+.a-propos .carte-temoignage__titre {
+    margin: 1rem 0 0;
+    font-family: "Merriweather", serif;
+    font-size: 0.8rem;
+}
+
+.a-propos__bouton {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    background: var(--jaune);
+    color: var(--noir);
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.a-propos__bouton:hover {
+    background: var(--jaune-fonce);
+}
+
+/* Mobiles */
+
+@media (max-width: 750px) {
+    .a-propos__valeurs,
+    .a-propos__temoignages {
+        padding-inline: 1.5rem;
+    }
+
+    .a-propos__valeurs {
+        grid-template-columns: 1fr;
+    }
+
+    .a-propos__grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

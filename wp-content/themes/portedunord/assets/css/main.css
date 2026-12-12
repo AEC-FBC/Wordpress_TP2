@@ -1,0 +1,27 @@
+:root {
+	--turquoise: #2dccd3;
+	--turquoise-fonce: #1f8f94;
+	--jaune: #ffb81c;
+	--jaune-fonce: #cf8e00;
+	--argent: #d9d9d6;
+	--argent-fonce: #b4b4ae;
+	--gris-fonce: #54585a;
+	--blanc: #ffffff;
+	--noir: #000000;
+	--creme: #f9f8f1;
+}
+
+body {
+	margin: 0;
+	font-family: "Merriweather", serif;
+	font-size: 0.875rem;
+	line-height: 1.6;
+	color: var(--noir);
+}
+
+h1,
+h2,
+h3 {
+	font-family: "Oswald", sans-serif;
+	text-transform: uppercase;
+}

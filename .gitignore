@@ -13,6 +13,7 @@ wp-content/plugins/*
 !wp-content/themes/
 wp-content/themes/*
 !wp-content/themes/.gitkeep
+!wp-content/themes/portedunord/
 
 # ========================================
 # Environnement local
