@@ -18,7 +18,12 @@ define('SI_URL', plugin_dir_url(__FILE__));
 define('SI_VERSION', '1.0.0');
 
 // Chargement des fonctionnalités.
+require_once SI_PATH . 'includes/database.php';
+require_once SI_PATH . 'includes/activation.php';
 require_once SI_PATH . 'includes/diagnostic.php';
+
+// Initialisation de l'extension.
+register_activation_hook(__FILE__, 'si_activate');
 
 // Chargement de l'administration.
 if (is_admin()) {
